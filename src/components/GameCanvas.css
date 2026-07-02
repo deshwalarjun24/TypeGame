@@ -1,0 +1,29 @@
+.game-canvas {
+  position: relative;
+  height: 100%;
+  overflow: hidden;
+  background: #000510;
+}
+
+.starfield {
+  position: absolute;
+  inset: 0;
+}
+
+.star {
+  position: absolute;
+  top: 0;
+  background: #ffffff;
+  border-radius: 50%;
+  animation: star-fall linear infinite, twinkle ease-in-out infinite alternate;
+}
+
+@keyframes star-fall {
+  from { transform: translateY(-4px); }
+  to   { transform: translateY(105vh); }
+}
+
+@keyframes twinkle {
+  from { opacity: 0.15; }
+  to   { opacity: 1; }
+}
